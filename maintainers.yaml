@@ -1,5 +1,12 @@
 # Maintainer roster for ORAS
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
+#
+# Every team below is managed, so its members are provisioned CNCF maintainer
+# resources (mailing list, Copilot seats). Service desk access is limited to
+# the members of the "servicedesk" team.
+#
+# Subproject team names match the GitHub team slugs in oras-project, and
+# members come from each repository's OWNERS/MAINTAINERS files.
 
 
 maintainers:
@@ -8,6 +15,76 @@ maintainers:
     teams:
       - name: "project-maintainers"
         members:
+          - sabre1041
+          - sajayantony
+          - shizhMSFT
+          - TerryHowe
+
+      - name: "servicedesk"
+        members:
+          - sabre1041
+          - sajayantony
+          - shizhMSFT
+          - TerryHowe
+
+      # https://github.com/oras-project/oras
+      - name: "oras-maintainers"
+        members:
+          - qweeah
+          - sabre1041
+          - sajayantony
+          - shizhMSFT
+          - TanvirTian
+          - TerryHowe
+
+      # https://github.com/oras-project/oras-go
+      - name: "oras-go-maintainers"
+        members:
+          - sabre1041
+          - shizhMSFT
+          - TerryHowe
+
+      # https://github.com/oras-project/setup-oras
+      - name: "setup-oras-maintainers"
+        members:
+          - sabre1041
+          - shizhMSFT
+          - TerryHowe
+          - wangxiaoxuan273
+
+      # https://github.com/oras-project/oras-py
+      - name: "oras-py-maintainers"
+        members:
+          - vsoch
+
+      # https://github.com/oras-project/oras-java
+      - name: "oras-java-sdk"
+        members:
+          - FeynmanZhou
+          - jonesbusy
+
+      # https://github.com/oras-project/oras-dotnet
+      - name: "oras-dotnet-maintainers"
+        members:
+          - akashsinghal
+          - sajayantony
+          - sammychinedu2ky
+          - shizhMSFT
+          - Wwwsylvia
+
+      # https://github.com/oras-project/rust-oci-client
+      # https://github.com/oras-project/rust-oci-client-node
+      - name: "rust-oci-client-maintainers"
+        members:
+          - bacongobbler
+          - davidfestal
+          - flavio
+          - thomastaylor312
+
+      # https://github.com/oras-project/oras-www
+      - name: "oras-www-maintainers"
+        members:
+          - FeynmanZhou
           - sabre1041
           - sajayantony
           - shizhMSFT
