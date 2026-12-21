@@ -2,8 +2,8 @@
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 #
 # Every team below is managed, so its members are provisioned CNCF maintainer
-# resources (mailing list, Copilot seats). Service desk access is limited to
-# the members of the "servicedesk" team.
+# resources (mailing list, service desk, Copilot seats). There is no
+# "servicedesk" team, so every maintainer gets service desk access.
 #
 # Subproject team names match the GitHub team slugs in oras-project, and
 # members come from each repository's OWNERS/MAINTAINERS files.
@@ -14,13 +14,6 @@ maintainers:
     org: "oras-project"
     teams:
       - name: "project-maintainers"
-        members:
-          - sabre1041
-          - sajayantony
-          - shizhMSFT
-          - TerryHowe
-
-      - name: "servicedesk"
         members:
           - sabre1041
           - sajayantony
